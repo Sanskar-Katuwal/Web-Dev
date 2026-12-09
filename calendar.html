@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>December 2026</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: #eef4ff;
+    }
+
+    .calendar {
+      width: min(760px, 92vw);
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px #48699c33;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      background: #315ea8;
+    }
+
+    .days {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+    }
+
+    .days span {
+      min-height: 70px;
+      padding: 12px;
+      border-right: 1px solid #e4eaf3;
+      border-bottom: 1px solid #e4eaf3;
+      font-weight: bold;
+    }
+
+    .days span:nth-child(7n) {
+      border-right: 0;
+    }
+
+    .weekday {
+      min-height: auto !important;
+      padding: 10px 4px !important;
+      text-align: center;
+      color: #4d5d78;
+      background: #f4f7fb;
+    }
+
+    .today {
+      color: white;
+      background: #315ea8;
+      border-radius: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="calendar">
+    <h1>December 2026</h1>
+    <div class="days">
+      <span class="weekday">Sun</span><span class="weekday">Mon</span>
+      <span class="weekday">Tue</span><span class="weekday">Wed</span>
+      <span class="weekday">Thu</span><span class="weekday">Fri</span>
+      <span class="weekday">Sat</span>
+
+      <span></span><span></span>
+      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+      <span>6</span><span>7</span><span>8</span><span class="today">9</span>
+      <span>10</span><span>11</span><span>12</span>
+      <span>13</span><span>14</span><span>15</span><span>16</span>
+      <span>17</span><span>18</span><span>19</span>
+      <span>20</span><span>21</span><span>22</span><span>23</span>
+      <span>24</span><span>25</span><span>26</span>
+      <span>27</span><span>28</span><span>29</span><span>30</span>
+      <span>31</span><span></span><span></span>
+    </div>
+  </main>
+</body>
+</html>
